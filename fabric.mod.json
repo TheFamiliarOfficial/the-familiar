@@ -1,0 +1,43 @@
+{
+	"schemaVersion": 1,
+	"id": "familiar",
+	"version": "1.0.13",
+	"name": "FAMILIAR",
+	"description": "Something wears a familiar face. It knows your voice. It is already inside.",
+	"authors": [
+		"Grays"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "All-Rights-Reserved",
+	"icon": "assets/familiar/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.grays.familiar.FamiliarMod"
+		],
+		"client": [
+			"com.grays.familiar.client.FamiliarClient"
+		]
+	},
+	"mixins": [
+		"familiar.mixins.json",
+		{
+			"config": "familiar.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"recommends": {
+		"voicechat": "*",
+		"xaerominimap": "*",
+		"xaeroworldmap": "*"
+	}
+}
