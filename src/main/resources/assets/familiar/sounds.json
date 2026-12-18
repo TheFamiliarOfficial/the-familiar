@@ -1,0 +1,260 @@
+{
+  "ambient/bell": {
+    "sounds": [
+      "familiar:ambient/bell"
+    ],
+    "subtitle": "Familiar: ambient bell"
+  },
+  "ambient/chase": {
+    "sounds": [
+      "familiar:ambient/chase"
+    ],
+    "subtitle": "Familiar: ambient chase"
+  },
+  "ambient/dread_high": {
+    "sounds": [
+      "familiar:ambient/dread_high"
+    ],
+    "subtitle": "Familiar: ambient dread high"
+  },
+  "ambient/dread_low": {
+    "sounds": [
+      "familiar:ambient/dread_low"
+    ],
+    "subtitle": "Familiar: ambient dread low"
+  },
+  "ambient/radio": {
+    "sounds": [
+      "familiar:ambient/radio"
+    ],
+    "subtitle": "Familiar: ambient radio"
+  },
+  "body/breath": {
+    "sounds": [
+      "familiar:body/breath"
+    ],
+    "subtitle": "Familiar: body breath"
+  },
+  "body/breath_close": {
+    "sounds": [
+      "familiar:body/breath_close"
+    ],
+    "subtitle": "Familiar: body breath close"
+  },
+  "body/heartbeat": {
+    "sounds": [
+      "familiar:body/heartbeat"
+    ],
+    "subtitle": "Familiar: body heartbeat"
+  },
+  "body/heartbeat_fast": {
+    "sounds": [
+      "familiar:body/heartbeat_fast"
+    ],
+    "subtitle": "Familiar: body heartbeat fast"
+  },
+  "body/wake": {
+    "sounds": [
+      "familiar:body/wake"
+    ],
+    "subtitle": "Familiar: body wake"
+  },
+  "entity/death": {
+    "sounds": [
+      "familiar:entity/death"
+    ],
+    "subtitle": "Familiar: entity death"
+  },
+  "entity/hurt": {
+    "sounds": [
+      "familiar:entity/hurt"
+    ],
+    "subtitle": "Familiar: entity hurt"
+  },
+  "entity/idle": {
+    "sounds": [
+      "familiar:entity/idle"
+    ],
+    "subtitle": "Familiar: entity idle"
+  },
+  "foley/bone_crack": {
+    "sounds": [
+      "familiar:foley/bone_crack"
+    ],
+    "subtitle": "Familiar: foley bone crack"
+  },
+  "foley/door_creak": {
+    "sounds": [
+      "familiar:foley/door_creak"
+    ],
+    "subtitle": "Familiar: foley door creak"
+  },
+  "foley/glitch": {
+    "sounds": [
+      "familiar:foley/glitch"
+    ],
+    "subtitle": "Familiar: foley glitch"
+  },
+  "foley/knock": {
+    "sounds": [
+      "familiar:foley/knock"
+    ],
+    "subtitle": "Familiar: foley knock"
+  },
+  "foley/static_burst": {
+    "sounds": [
+      "familiar:foley/static_burst"
+    ],
+    "subtitle": "Familiar: foley static burst"
+  },
+  "foley/wet_step": {
+    "sounds": [
+      "familiar:foley/wet_step"
+    ],
+    "subtitle": "Familiar: foley wet step"
+  },
+  "sting/hit": {
+    "sounds": [
+      "familiar:sting/hit"
+    ],
+    "subtitle": "Familiar: sting hit"
+  },
+  "sting/jumpscare": {
+    "sounds": [
+      "familiar:sting/jumpscare"
+    ],
+    "subtitle": "Familiar: sting jumpscare"
+  },
+  "sting/scream": {
+    "sounds": [
+      "familiar:sting/scream"
+    ],
+    "subtitle": "Familiar: sting scream"
+  },
+  "whisper/already_inside": {
+    "sounds": [
+      "familiar:whisper/already_inside"
+    ],
+    "subtitle": "Familiar: whisper already inside"
+  },
+  "whisper/behind_you": {
+    "sounds": [
+      "familiar:whisper/behind_you"
+    ],
+    "subtitle": "Familiar: whisper behind you"
+  },
+  "whisper/behind_you_rev": {
+    "sounds": [
+      "familiar:whisper/behind_you_rev"
+    ],
+    "subtitle": "Familiar: whisper behind you rev"
+  },
+  "whisper/chorus": {
+    "sounds": [
+      "familiar:whisper/chorus"
+    ],
+    "subtitle": "Familiar: whisper chorus"
+  },
+  "whisper/closer": {
+    "sounds": [
+      "familiar:whisper/closer"
+    ],
+    "subtitle": "Familiar: whisper closer"
+  },
+  "whisper/dont_look": {
+    "sounds": [
+      "familiar:whisper/dont_look"
+    ],
+    "subtitle": "Familiar: whisper dont look"
+  },
+  "whisper/dont_turn_around": {
+    "sounds": [
+      "familiar:whisper/dont_turn_around"
+    ],
+    "subtitle": "Familiar: whisper dont turn around"
+  },
+  "whisper/hello": {
+    "sounds": [
+      "familiar:whisper/hello"
+    ],
+    "subtitle": "Familiar: whisper hello"
+  },
+  "whisper/i_can_hear_you": {
+    "sounds": [
+      "familiar:whisper/i_can_hear_you"
+    ],
+    "subtitle": "Familiar: whisper i can hear you"
+  },
+  "whisper/i_see_you": {
+    "sounds": [
+      "familiar:whisper/i_see_you"
+    ],
+    "subtitle": "Familiar: whisper i see you"
+  },
+  "whisper/im_sorry": {
+    "sounds": [
+      "familiar:whisper/im_sorry"
+    ],
+    "subtitle": "Familiar: whisper im sorry"
+  },
+  "whisper/let_me_in": {
+    "sounds": [
+      "familiar:whisper/let_me_in"
+    ],
+    "subtitle": "Familiar: whisper let me in"
+  },
+  "whisper/look_at_me": {
+    "sounds": [
+      "familiar:whisper/look_at_me"
+    ],
+    "subtitle": "Familiar: whisper look at me"
+  },
+  "whisper/not_alone": {
+    "sounds": [
+      "familiar:whisper/not_alone"
+    ],
+    "subtitle": "Familiar: whisper not alone"
+  },
+  "whisper/shouldnt_come": {
+    "sounds": [
+      "familiar:whisper/shouldnt_come"
+    ],
+    "subtitle": "Familiar: whisper shouldnt come"
+  },
+  "whisper/so_dark": {
+    "sounds": [
+      "familiar:whisper/so_dark"
+    ],
+    "subtitle": "Familiar: whisper so dark"
+  },
+  "whisper/stay": {
+    "sounds": [
+      "familiar:whisper/stay"
+    ],
+    "subtitle": "Familiar: whisper stay"
+  },
+  "whisper/wake_up": {
+    "sounds": [
+      "familiar:whisper/wake_up"
+    ],
+    "subtitle": "Familiar: whisper wake up"
+  },
+  "whisper/why_did_you_leave": {
+    "sounds": [
+      "familiar:whisper/why_did_you_leave"
+    ],
+    "subtitle": "Familiar: whisper why did you leave"
+  },
+  "whisper/your_name": {
+    "sounds": [
+      "familiar:whisper/your_name"
+    ],
+    "subtitle": "Familiar: whisper your name"
+  },
+  "whisper/your_name_rev": {
+    "sounds": [
+      "familiar:whisper/your_name_rev"
+    ],
+    "subtitle": "Familiar: whisper your name rev"
+  }
+}

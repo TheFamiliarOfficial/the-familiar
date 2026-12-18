@@ -1,0 +1,22 @@
+{
+  "parent": "minecraft:adventure/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:music_disc_11"
+    },
+    "title": {
+      "translate": "advancement.familiar.heard_voice_mimic.title"
+    },
+    "description": {
+      "translate": "advancement.familiar.heard_voice_mimic.description"
+    },
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "heard": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

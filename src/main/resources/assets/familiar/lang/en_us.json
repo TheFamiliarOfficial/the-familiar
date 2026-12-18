@@ -1,0 +1,14 @@
+{
+	"entity.familiar.familiar": "The Familiar",
+	"subtitles.familiar.entity": "Something wears a familiar voice",
+	"subtitles.familiar.whisper": "A voice inside your head",
+	"subtitles.familiar.sting": "The Familiar",
+	"subtitles.familiar.ambient": "The air goes wrong",
+	"item.familiar.ashen_ward": "Ashen Ward / Tarnished Mirror",
+	"advancement.familiar.survive_first_hunt.title": "ST!LL BR3ATH1NG",
+	"advancement.familiar.survive_first_hunt.description": "// it stopped hunting. it kept counting.",
+	"advancement.familiar.witness_doppelganger.title": "FAC3_1S_Y0URS",
+	"advancement.familiar.witness_doppelganger.description": "// it smiled with your mouth",
+	"advancement.familiar.heard_voice_mimic.title": "V01C3_L0CK",
+	"advancement.familiar.heard_voice_mimic.description": "// your voice said your name. you didn't."
+}

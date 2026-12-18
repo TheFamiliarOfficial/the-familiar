@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "com.grays.familiar.client.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"client": [
+		"CameraMixin",
+		"BackgroundRendererMixin",
+		"ItemStackTooltipMixin",
+		"PlayerListHudMixin",
+		"DebugHudMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

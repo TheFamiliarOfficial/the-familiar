@@ -1,0 +1,7 @@
+{
+  "_comment": "Zero radar identity. Xaero's 'nothing' rule: an unrecognized icon form yields no icon; 'null' catches entities with no variant id and 'default' catches every variant. familiar_none.png is a fully transparent fallback sprite.",
+  "variants": {
+    "null": "nothing",
+    "default": "nothing"
+  }
+}

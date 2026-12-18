@@ -1,0 +1,7 @@
+{
+  "_comment": "Mirror of the Xaero zero-radar definition for the FAMILIAR namespace. Xaero reads the copy under assets/xaerominimap; this copy documents the same rule in the mod namespace.",
+  "variants": {
+    "null": "nothing",
+    "default": "nothing"
+  }
+}
